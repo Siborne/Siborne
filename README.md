@@ -73,19 +73,19 @@ I like turning ideas into tools that are actually useful. 🚀
 
 ```text
 💬 Programming Languages:
-SCSS                     3 hrs 21 mins        ███████░░░░░░░░░░░░░░░░░░   28.74 %
-Other                    2 hrs 20 mins        █████░░░░░░░░░░░░░░░░░░░░   20.07 %
-Vue                      1 hr 48 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.50 %
-Python                   37 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    5.34 %
-HTML                     36 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    5.16 %
+Other                    6 hrs 35 mins        ███████████░░░░░░░░░░░░░░   43.35 %
+SCSS                     3 hrs 21 mins        ██████░░░░░░░░░░░░░░░░░░░   22.13 %
+Vue                      1 hr 48 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.94 %
+HTML                     39 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    4.34 %
+CSS                      34 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    3.76 %
 
 🔥 Editors:
-Codex Vscode             8 hrs 28 mins        ██████████████████░░░░░░░   72.49 %
-WindowsTerminalHost      2 hrs 17 mins        █████░░░░░░░░░░░░░░░░░░░░   19.62 %
-IntelliJ IDEA            32 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    4.68 %
+Codex Vscode             7 hrs 47 mins        █████████████░░░░░░░░░░░░   51.24 %
+WindowsTerminalHost      6 hrs 25 mins        ███████████░░░░░░░░░░░░░░   42.32 %
+IntelliJ IDEA            32 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    3.61 %
 
 💻 Operating System:
-Windows                  11 hrs 42 mins       █████████████████████████   100.00 %
+Windows                  15 hrs 11 mins       █████████████████████████   100.00 %
 ```
 
 [View full WakaTime analytics →](WAKATIME.md)
