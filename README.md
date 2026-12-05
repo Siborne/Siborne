@@ -65,27 +65,27 @@ I like turning ideas into tools that are actually useful. 🚀
 
 <!--START_SECTION:waka-summary-->
 <p align="center">
-  <img src="https://img.shields.io/badge/Code%20Time-1%2C383%20hrs%2020%20mins-blue?style=flat" alt="Code Time" />
-  <img src="https://img.shields.io/badge/AI%20Code%20Time-73%20hrs%2035%20mins-blue?style=flat" alt="AI Code Time" />
+  <img src="https://img.shields.io/badge/Code%20Time-1%2C397%20hrs%2016%20mins-blue?style=flat" alt="Code Time" />
+  <img src="https://img.shields.io/badge/AI%20Code%20Time-82%20hrs%2052%20mins-blue?style=flat" alt="AI Code Time" />
 </p>
 
 **📊 This Week I Spent My Time On**
 
 ```text
 💬 Programming Languages:
-Other                    13 hrs 42 mins       ███████████░░░░░░░░░░░░░░   44.67 %
-SCSS                     3 hrs 21 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.96 %
-Java                     2 hrs 40 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    8.71 %
-Vue                      2 hrs 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    8.37 %
-Markdown                 1 hr 28 mins         █░░░░░░░░░░░░░░░░░░░░░░░░    4.81 %
+Other                    19 hrs 27 mins       █████████████░░░░░░░░░░░░   51.67 %
+SCSS                     3 hrs 21 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    8.93 %
+Python                   2 hrs 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    7.47 %
+Vue                      2 hrs 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    6.82 %
+Java                     2 hrs 25 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    6.45 %
 
 🔥 Editors:
-Codex Vscode             16 hrs 16 mins       █████████████░░░░░░░░░░░░   53.05 %
-WindowsTerminalHost      13 hrs 23 mins       ███████████░░░░░░░░░░░░░░   43.67 %
-IntelliJ IDEA            32 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    1.79 %
+WindowsTerminalHost      19 hrs 1 min         █████████████░░░░░░░░░░░░   50.52 %
+Codex Vscode             16 hrs 31 mins       ███████████░░░░░░░░░░░░░░   43.88 %
+PyCharm                  1 hr 38 mins         █░░░░░░░░░░░░░░░░░░░░░░░░    4.38 %
 
 💻 Operating System:
-Windows                  30 hrs 40 mins       █████████████████████████   100.00 %
+Windows                  37 hrs 39 mins       █████████████████████████   100.00 %
 ```
 
 [View full WakaTime analytics →](WAKATIME.md)
