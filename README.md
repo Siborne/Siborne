@@ -73,19 +73,19 @@ I like turning ideas into tools that are actually useful. 🚀
 
 ```text
 💬 Programming Languages:
-Other                    23 hrs 3 mins        ████████████████████░░░░░   79.42 %
-Python                   2 hrs 22 mins        ██░░░░░░░░░░░░░░░░░░░░░░░    8.20 %
-Java                     1 hr 29 mins         █░░░░░░░░░░░░░░░░░░░░░░░░    5.16 %
-HTML                     31 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    1.80 %
-Markdown                 22 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░    1.27 %
+Other                    19 hrs 56 mins       ██████████████████████░░░   89.05 %
+Python                   1 hr 30 mins         ██░░░░░░░░░░░░░░░░░░░░░░░    6.72 %
+HTML                     31 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    2.34 %
+Git Config               8 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░    0.63 %
+JSON                     8 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░    0.61 %
 
 🔥 Editors:
-WindowsTerminalHost      22 hrs 57 mins       ████████████████████░░░░░   79.13 %
-Codex Vscode             4 hrs 12 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.50 %
-PyCharm                  1 hr 38 mins         █░░░░░░░░░░░░░░░░░░░░░░░░    5.68 %
+WindowsTerminalHost      19 hrs 37 mins       ██████████████████████░░░   87.67 %
+PyCharm                  1 hr 38 mins         ██░░░░░░░░░░░░░░░░░░░░░░░    7.36 %
+Codex Vscode             54 mins              █░░░░░░░░░░░░░░░░░░░░░░░░    4.08 %
 
 💻 Operating System:
-Windows                  29 hrs 1 min         █████████████████████████   100.00 %
+Windows                  22 hrs 23 mins       █████████████████████████   100.00 %
 ```
 
 [View full WakaTime analytics →](WAKATIME.md)
