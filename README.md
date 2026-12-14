@@ -30,7 +30,7 @@
   <tr>
     <td width="28%" valign="middle">
       <a href="https://github.com/Siborne/OJFlow">
-        <img src="assets/projects/ojflow.jpg" width="100%" alt="OJFlow workbench" />
+        <img src="assets/projects/ojflow.jpg" width="100%" alt="OJFlow landing page" />
       </a>
     </td>
     <td width="72%" valign="top">
@@ -48,7 +48,7 @@
   <tr>
     <td width="28%" valign="middle">
       <a href="https://github.com/Siborne/YiSmart-Cloud">
-        <img src="assets/projects/yismart.jpg" width="100%" alt="YiSmart-Cloud dashboard" />
+        <img src="assets/projects/yismart.jpg" width="100%" alt="YiSmart-Cloud landing page" />
       </a>
     </td>
     <td width="72%" valign="top">
@@ -56,7 +56,10 @@
       <p>Full-stack senior-care operations platform with a multi-module Spring Boot backend, Vue 3 admin and UniApp family client.</p>
       <p><code>Spring Boot</code> <code>Vue 3</code> <code>UniApp</code> <code>MySQL</code> <code>Redis</code></p>
       <p><strong>Highlights:</strong> RBAC · JWT + Redis · async health-report analysis</p>
-      <p><a href="https://github.com/Siborne/YiSmart-Cloud">Repository</a></p>
+      <p>
+        <a href="https://github.com/Siborne/YiSmart-Cloud">Repository</a> ·
+        <a href="https://siborne.top/YiSmart-Cloud/">Website</a>
+      </p>
     </td>
   </tr>
   <tr>
@@ -111,7 +114,7 @@
 
 <p align="center">
   <a href="https://github.com/Siborne">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Siborne&theme=github_dark" width="100%" alt="GitHub contribution summary" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Siborne&theme=transparent" width="100%" alt="GitHub contribution summary" />
   </a>
 </p>
 
