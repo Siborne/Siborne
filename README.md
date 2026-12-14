@@ -134,10 +134,7 @@
 
 <p align="center">
   <a href="https://github.com/Siborne">
-    <img src="https://github-readme-stats.vercel.app/api?username=Siborne&show_icons=true&hide_title=true&hide_rank=true&theme=transparent&locale=en" width="49%" alt="GitHub stats" />
-  </a>
-  <a href="https://github.com/Siborne">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Siborne&theme=transparent&hide_border=true" width="49%" alt="GitHub streak" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Siborne&theme=github_dark" width="100%" alt="GitHub contribution summary" />
   </a>
 </p>
 
