@@ -383,13 +383,25 @@ def range_tables(stats: dict[str, dict[str, Any]]) -> tuple[str, str]:
 
 def build_summary(stats: dict[str, dict[str, Any]]) -> str:
     all_data = stats["all_time"]
+    month_data = stats["last_30_days"]
     code_time = (
         all_data.get("human_readable_total_including_other_language")
         or all_data.get("human_readable_total")
         or "No data"
     )
-    ai_category = find_ai_category(all_data)
-    ai_code_time = ai_category.get("text") if ai_category else "No data"
+    month_time = (
+        month_data.get("human_readable_total_including_other_language")
+        or month_data.get("human_readable_total")
+        or "No data"
+    )
+    days = all_data.get("days_minus_holidays")
+    total_days = all_data.get("days_including_holidays")
+    if days is None:
+        days_text = "No data"
+    elif total_days is None:
+        days_text = intcomma(days)
+    else:
+        days_text = f"{intcomma(days)} / {intcomma(total_days)}"
 
     def badge(label: str, value: str) -> str:
         return (
@@ -402,16 +414,11 @@ def build_summary(stats: dict[str, dict[str, Any]]) -> str:
         [
             '<p align="center">',
             f'  <img src="{badge("Code Time", code_time)}" alt="Code Time" />',
-            f'  <img src="{badge("AI Code Time", ai_code_time)}" alt="AI Code Time" />',
+            f'  <img src="{badge("Days Coded", days_text)}" alt="Days Coded" />',
+            f'  <img src="{badge("Last 30 Days", month_time)}" alt="Last 30 Days" />',
             "</p>",
             "",
-            "**📊 This Week I Spent My Time On**",
-            "",
-            "```text",
-            weekly_block(stats["last_7_days"]),
-            "```",
-            "",
-            "[View full WakaTime analytics →](WAKATIME.md)",
+            f"**Tracked days:** {days_text} · [Full WakaTime analytics →](WAKATIME.md)",
         ]
     )
 
@@ -478,7 +485,7 @@ def update_readme(readme: str, summary: str) -> str:
     if pattern.search(readme):
         readme = pattern.sub(lambda _: block, readme, count=1)
     else:
-        heading = "### ⏱️ Coding & AI Analytics"
+        heading = "### Coding consistency"
         if heading not in readme:
             raise RuntimeError(f"README heading not found: {heading}")
         readme = readme.replace(heading, f"{heading}\n\n{block}", 1)
