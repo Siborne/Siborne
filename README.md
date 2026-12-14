@@ -10,10 +10,11 @@
   <p>Java / Spring Boot · TypeScript / Electron · AI agents &amp; automation</p>
 
   <p>
-    <a href="https://siborne.top"><img src="https://img.shields.io/badge/Blog-siborne.top-4A90D9?style=flat-square&logo=ghost&logoColor=white" alt="Blog" /></a>
-    <a href="https://github.com/Siborne"><img src="https://img.shields.io/badge/GitHub-Siborne-282C34?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://space.bilibili.com/511148907"><img src="https://img.shields.io/badge/Bilibili-511148907-00A1D6?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" /></a>
-    <a href="mailto:siborne.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://github.com/Siborne"><img src="https://img.shields.io/badge/GitHub-282C34?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+    <a href="https://siborne.top"><img src="https://img.shields.io/badge/Blog-4A90D9?style=flat&logo=ghost&logoColor=FFFFFF" alt="Blog" /></a>
+    <a href="https://space.bilibili.com/511148907"><img src="https://img.shields.io/badge/Bilibili-00A1D6?style=flat&logo=bilibili&logoColor=FFFFFF" alt="Bilibili" /></a>
+    <a href="mailto:siborne.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-siborne.dev@gmail.com-EA4335?style=flat&logo=gmail&logoColor=FFFFFF" alt="Gmail" /></a>
+    <a href="https://leetcode.cn/u/siborne/"><img src="https://img.shields.io/badge/LeetCode-Siborne-FFA116?style=flat&logo=LeetCode&logoColor=FFFFFF" alt="LeetCode" /></a>
   </p>
 
   <p>
