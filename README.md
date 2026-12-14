@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.jpg" width="62%" alt="Siborne banner" />
+  <img src="assets/banner.jpg" width="86%" alt="Siborne banner" />
 
   <h1>Siborne</h1>
 
@@ -28,16 +28,15 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="28%" valign="middle">
+      <a href="https://github.com/Siborne/OJFlow">
+        <img src="assets/projects/ojflow.jpg" width="100%" alt="OJFlow workbench" />
+      </a>
+    </td>
+    <td width="72%" valign="top">
       <h3>OJFlow</h3>
-      <p><strong>One workspace for competitive programming.</strong></p>
-      <p>An open-source Electron desktop app that brings contests, ratings, problem search, practice notes, templates and schedules from 10 online judges into one place.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Electron-30-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
-        <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/SQLite-local--first-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-      </p>
+      <p>Open-source desktop workspace unifying contests, ratings, problem search, practice notes and schedules across 10 online judges.</p>
+      <p><code>Electron</code> <code>React</code> <code>TypeScript</code> <code>SQLite</code></p>
       <p><strong>Shipped:</strong> v1.5.1 · Windows / macOS / Linux · CI + release pipeline</p>
       <p>
         <a href="https://github.com/Siborne/OJFlow">Repository</a> ·
@@ -45,58 +44,36 @@
         <a href="https://github.com/Siborne/OJFlow/releases/latest">Download</a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Siborne/OJFlow">
-        <img src="https://raw.githubusercontent.com/Siborne/OJFlow/main/docs/assets/screenshots/workbench.jpg" width="100%" alt="OJFlow workbench" />
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <a href="https://github.com/Siborne/YiSmart-Cloud">
+        <img src="assets/projects/yismart.jpg" width="100%" alt="YiSmart-Cloud dashboard" />
       </a>
     </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="72%" valign="top">
       <h3>YiSmart-Cloud</h3>
-      <p><strong>A full-stack operations platform for senior-care organizations.</strong></p>
-      <p>Multi-module Spring Boot backend with a Vue 3 admin console and UniApp family client. Covers admission, beds, care plans, contracts, billing, health assessment and family services.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-multi--module-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/Vue_3-Vite-42B883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
-        <img src="https://img.shields.io/badge/UniApp-H5_%2B_mini_program-2B9939?style=flat-square" alt="UniApp" />
-        <img src="https://img.shields.io/badge/MySQL_%2B_Redis-data_layer-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL and Redis" />
-      </p>
-      <p><strong>Highlights:</strong> RBAC, JWT + Redis, MyBatis-Plus, async health-report analysis, reproducible mock data</p>
+      <p>Full-stack senior-care operations platform with a multi-module Spring Boot backend, Vue 3 admin and UniApp family client.</p>
+      <p><code>Spring Boot</code> <code>Vue 3</code> <code>UniApp</code> <code>MySQL</code> <code>Redis</code></p>
+      <p><strong>Highlights:</strong> RBAC · JWT + Redis · async health-report analysis</p>
       <p><a href="https://github.com/Siborne/YiSmart-Cloud">Repository</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Siborne/YiSmart-Cloud">
-        <img src="https://raw.githubusercontent.com/Siborne/YiSmart-Cloud/main/assets/readme/screenshots/dashboard.png" width="100%" alt="YiSmart-Cloud dashboard" />
+  </tr>
+  <tr>
+    <td width="28%" valign="middle">
+      <a href="https://github.com/Siborne/how-to-research">
+        <img src="assets/projects/research-guide.jpg" width="100%" alt="how-to-research website" />
       </a>
     </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="72%" valign="top">
       <h3>how-to-research</h3>
-      <p><strong>A practical field guide for first-time researchers.</strong></p>
-      <p>An open knowledge base covering how to find and read papers, develop ideas, present, meet, write each section of a paper and handle rebuttals. Published as a website and an auto-generated PDF.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Markdown-docs-000000?style=flat-square&logo=markdown&logoColor=white" alt="Markdown" />
-        <img src="https://img.shields.io/badge/GitHub_Pages-site-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
-        <img src="https://img.shields.io/badge/PDF-auto--released-EC1C24?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="PDF" />
-      </p>
+      <p>Open handbook for first-time researchers covering paper reading, ideas, meetings, writing and rebuttals.</p>
+      <p><code>Markdown</code> <code>GitHub Pages</code> <code>PDF</code></p>
       <p><strong>Traction:</strong> 11 stars · website + downloadable handbook</p>
       <p>
         <a href="https://github.com/Siborne/how-to-research">Repository</a> ·
         <a href="https://siborne.top/how-to-research/">Read online</a>
       </p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Siborne/how-to-research">
-        <img src="https://raw.githubusercontent.com/Siborne/how-to-research/main/assets/how-to-research-logo.png" width="55%" alt="how-to-research logo" />
-      </a>
     </td>
   </tr>
 </table>
