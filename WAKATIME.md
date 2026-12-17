@@ -2,51 +2,51 @@
 
 [← Back to profile](README.md)
 
-_Last updated: 2026-12-16 08:49 UTC_
+_Last updated: 2026-12-17 00:37 UTC_
 
 ## Coding Time by Range
 
 | Range | Total | Daily average | Best day | Days coded |
 |---|---|---|---|---|
-| 7 days | 16 hrs 32 mins | 3 hrs 18 mins | 2026-12-12 · 7 hrs 5 mins | 5 / 7 |
-| 30 days | 87 hrs 49 mins | 3 hrs 49 mins | 2026-11-28 · 9 hrs 58 mins | 23 / 30 |
-| 6 months | 339 hrs 21 mins | 2 hrs 52 mins | 2026-11-04 · 10 hrs 3 mins | 118 / 182 |
-| 1 year | 1,002 hrs 11 mins | 3 hrs 34 mins | 2026-11-28 · 9 hrs 58 mins | 280 / 365 |
-| All time | 1,440 hrs 35 mins | 3 hrs 16 mins | 2026-11-28 · 9 hrs 58 mins | 440 / 648 |
+| 7 days | 17 hrs 39 mins | 2 hrs 56 mins | 2026-12-12 · 7 hrs 5 mins | 6 / 7 |
+| 30 days | 87 hrs 56 mins | 3 hrs 49 mins | 2026-11-28 · 9 hrs 58 mins | 23 / 30 |
+| 6 months | 337 hrs 7 mins | 2 hrs 51 mins | 2026-11-04 · 10 hrs 3 mins | 118 / 182 |
+| 1 year | 998 hrs 27 mins | 3 hrs 33 mins | 2026-11-28 · 9 hrs 58 mins | 280 / 365 |
+| All time | 1,441 hrs 22 mins | 3 hrs 16 mins | 2026-11-28 · 9 hrs 58 mins | 441 / 649 |
 
 ## AI Coding by Range
 
 | Range | AI time | AI / human written lines | Tokens (in / out) | Est. cost | Sessions / prompts | Top model / tool | Prompt / session style |
 |---|---|---|---|---|---|---|---|
-| 7 days | 8 hrs 40 mins (52.5%) | 9,233 / 0 (100.0% AI) | 21,112,057 / 1,106,496 | $1,001.49 | 12 / 45 | DeepSeek (76.0%) | Concise / Iterative |
-| 30 days | 44 hrs 16 mins (50.4%) | 89,233 / 1,427 (98.4% AI) | 220,941,748 / 6,556,553 | $7,140.96 | 65 / 269 | DeepSeek (82.5%) | Detailed / Iterative |
-| 6 months | 95 hrs 33 mins (28.2%) | 178,214 / 33,202 (84.3% AI) | 366,413,317 / 11,271,629 | $12,476.05 | 178 / 899 | DeepSeek (48.0%) | Verbose / Iterative |
-| 1 year | 82 hrs 34 mins (8.2%) | 148,090 / 75,115 (66.3% AI) | 406,730,151 / 6,702,152 | $5,696.18 | 374 / 1,455 | DeepSeek (38.7%) | Verbose / Iterative |
-| All time | 101 hrs 37 mins (7.0%) | 215,128 / 92,075 (70.0% AI) | 493,496,093 / 10,208,035 | $9,308.56 | 402 / 1,603 | DeepSeek (35.3%) | Verbose / Iterative |
+| 7 days | 8 hrs 40 mins (49.2%) | 9,233 / 0 (100.0% AI) | 21,112,057 / 1,106,496 | $1,001.49 | 12 / 45 | DeepSeek (76.0%) | Concise / Iterative |
+| 30 days | 44 hrs 10 mins (50.2%) | 91,205 / 1,427 (98.5% AI) | 218,863,877 / 6,614,715 | $7,165.32 | 65 / 268 | DeepSeek (82.9%) | Detailed / Iterative |
+| 6 months | 96 hrs 8 mins (28.5%) | 180,186 / 33,028 (84.5% AI) | 366,563,204 / 11,422,237 | $12,526.80 | 179 / 902 | DeepSeek (48.6%) | Verbose / Iterative |
+| 1 year | 82 hrs 34 mins (8.3%) | 148,090 / 75,115 (66.3% AI) | 406,730,151 / 6,702,152 | $5,696.18 | 374 / 1,455 | DeepSeek (38.7%) | Verbose / Iterative |
+| All time | 102 hrs 11 mins (7.1%) | 217,100 / 92,075 (70.2% AI) | 493,645,980 / 10,358,643 | $9,359.31 | 403 / 1,606 | DeepSeek (35.9%) | Verbose / Iterative |
 
 ## This Week I Spent My Time On
 
 ```text
 💬 Programming Languages:
-Other                    8 hrs 14 mins        ████████████░░░░░░░░░░░░░   49.76 %
-Markdown                 2 hrs 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.35 %
-CSS                      1 hr 22 mins         ██░░░░░░░░░░░░░░░░░░░░░░░    8.31 %
-HTML                     1 hr 6 mins          ██░░░░░░░░░░░░░░░░░░░░░░░    6.70 %
-SQL                      1 hr 6 mins          ██░░░░░░░░░░░░░░░░░░░░░░░    6.70 %
+Other                    9 hrs 20 mins        █████████████░░░░░░░░░░░░   52.92 %
+Markdown                 2 hrs 12 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.51 %
+CSS                      1 hr 22 mins         ██░░░░░░░░░░░░░░░░░░░░░░░    7.78 %
+HTML                     1 hr 6 mins          ██░░░░░░░░░░░░░░░░░░░░░░░    6.28 %
+SQL                      1 hr 6 mins          ██░░░░░░░░░░░░░░░░░░░░░░░    6.28 %
 
 🔥 Editors:
-WindowsTerminalHost      8 hrs 52 mins        █████████████░░░░░░░░░░░░   53.59 %
-Codex Vscode             7 hrs 38 mins        ████████████░░░░░░░░░░░░░   46.14 %
-Codex CLI                2 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░    0.28 %
+WindowsTerminalHost      9 hrs 58 mins        ██████████████░░░░░░░░░░░   56.50 %
+Codex Vscode             7 hrs 38 mins        ███████████░░░░░░░░░░░░░░   43.24 %
+Codex CLI                2 mins               ░░░░░░░░░░░░░░░░░░░░░░░░░    0.26 %
 
 💻 Operating System:
-Windows                  16 hrs 32 mins       █████████████████████████   100.00 %
+Windows                  17 hrs 39 mins       █████████████████████████   100.00 %
 ```
 
 ## AI Coding This Week
 
 ```text
-⏱ AI Coding Time: 8 hrs 40 mins (52.47%)
+⏱ AI Coding Time: 8 hrs 40 mins (49.18%)
 
 ✍️ 9,233 lines written by AI, 0 lines written by hand (100.00% AI-written)
 
