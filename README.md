@@ -123,12 +123,12 @@
 
 <!--START_SECTION:waka-summary-->
 <p align="center">
-  <img src="https://img.shields.io/badge/Code%20Time-1%2C459%20hrs%2017%20mins-blue?style=flat" alt="Code Time" />
-  <img src="https://img.shields.io/badge/Days%20Coded-449%20%2F%20660-blue?style=flat" alt="Days Coded" />
-  <img src="https://img.shields.io/badge/Last%2030%20Days-89%20hrs%208%20mins-blue?style=flat" alt="Last 30 Days" />
+  <img src="https://img.shields.io/badge/Code%20Time-1%2C462%20hrs%2056%20mins-blue?style=flat" alt="Code Time" />
+  <img src="https://img.shields.io/badge/Days%20Coded-450%20%2F%20661-blue?style=flat" alt="Days Coded" />
+  <img src="https://img.shields.io/badge/Last%2030%20Days-92%20hrs%2014%20mins-blue?style=flat" alt="Last 30 Days" />
 </p>
 
-**Tracked days:** 449 / 660 · [Full WakaTime analytics →](WAKATIME.md)
+**Tracked days:** 450 / 661 · [Full WakaTime analytics →](WAKATIME.md)
 <!--END_SECTION:waka-summary-->
 
 ## Contact
